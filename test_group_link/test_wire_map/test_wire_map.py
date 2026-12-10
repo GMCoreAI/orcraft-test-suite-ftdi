@@ -23,6 +23,7 @@ class TestWireMapConfig(LinkTestConfig):
 			"Both modules are opened once in _setup() and closed in _teardown()."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 
 	test_endpoint = OrcraftConfigField.Endpoint(default="localhost", label="Test Endpoint")
 

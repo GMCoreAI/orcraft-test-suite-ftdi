@@ -24,6 +24,7 @@ class TestExchangeMessagesConfig(LinkTestConfig):
 			"The case passes when both texts arrive unchanged."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 
 	reply = OrcraftConfigField.Text(default="Hello back from Orcraft", label="Reply")
 

@@ -19,6 +19,7 @@ class TestGroupLedsConfig(OrcraftTestGroupConfig):
 			"a time, then patterns walked over all of them, every write read back from the pins."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 	tests = OrcraftConfigField.Tests(
 		default_factory=lambda: [
 			TestLedBlink(),

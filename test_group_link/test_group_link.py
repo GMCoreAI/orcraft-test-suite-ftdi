@@ -21,6 +21,7 @@ class TestGroupLinkConfig(OrcraftTestGroupConfig):
 			"messages over them with a REQ/ACK handshake per nibble: to the aux endpoint, back, and both in turn."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 	tests = OrcraftConfigField.Tests(
 		default_factory=lambda: [
 			TestWireMap(),

@@ -20,7 +20,7 @@ class TestSuiteFtdiConfig(OrcraftTestSuiteConfig):
 			"on two endpoints, wired to each other, carry text messages across machines."
 		)
 	)
-	version = OrcraftConfigField.Text(default="0.0.1")
+	version = OrcraftConfigField.Text(default="1.1.0")
 	groups = OrcraftConfigField.Groups(
 		default_factory=lambda: [
 			TestGroupLeds(),

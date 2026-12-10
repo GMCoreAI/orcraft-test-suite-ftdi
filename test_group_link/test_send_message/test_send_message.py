@@ -26,6 +26,7 @@ class TestSendMessageConfig(LinkTestConfig):
 			"The case passes when the text that arrives equals the text that was sent."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 
 	test_endpoint = OrcraftConfigField.Endpoint(default="localhost", label="Test Endpoint")
 

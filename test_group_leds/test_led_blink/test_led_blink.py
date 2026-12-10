@@ -24,6 +24,7 @@ class TestLedBlinkConfig(ModuleTestConfig):
 			"so it passes when the module reports the level it was told to set."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 
 	test_endpoint = OrcraftConfigField.Endpoint(default="localhost", label="Test Endpoint")
 

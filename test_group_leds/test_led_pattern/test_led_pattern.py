@@ -37,6 +37,7 @@ class TestLedPatternConfig(ModuleTestConfig):
 			"case passes when the module reports each pattern it was told to set."
 		)
 	)
+	version = OrcraftConfigField.Text(default="1.1.0")
 
 	test_endpoint = OrcraftConfigField.Endpoint(default="localhost", label="Test Endpoint")
 
