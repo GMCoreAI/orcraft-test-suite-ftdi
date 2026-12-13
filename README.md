@@ -2,6 +2,20 @@
 
 An example Orcraft suite for hardware: it drives FT2232H modules as GPIO from Orcraft endpoints. One module on one endpoint blinks LEDs and reads its own wiring back; two modules on two endpoints, wired to each other, carry text messages across machines. The [FTDI Suite](https://orcraft.app/examples/ftdi-suite/) page explains the module setup, the wiring, the driver preparation and the tests, with a full run.
 
+## About Orcraft
+
+[Orcraft](https://orcraft.app) is the platform for test development and orchestration that lets you and your AI agents run the entire testing operation.
+
+You and your AI agents write the test logic, in plain Python. The Orcraft framework takes care of the rest: the GUI, the configuration, the machines the tests run on, getting the code to them, the logs, the results and the CI run.
+
+Install with:
+
+```
+pip install orcraft
+```
+
+[Watch the demo](https://orcraft.app/demo/) · [Getting started](https://orcraft.app/setup/getting-started/)
+
 ## Groups
 
 - LEDs
