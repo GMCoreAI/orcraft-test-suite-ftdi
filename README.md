@@ -6,6 +6,8 @@ An example Orcraft suite for hardware: it drives FT2232H modules as GPIO from Or
 
 [Orcraft](https://orcraft.app) is the platform for test development and orchestration that lets you and your AI agents run the entire testing operation.
 
+![Orcraft's charts of a test run, on a laptop in a lab](https://raw.githubusercontent.com/GMCoreAI/orcraft/main/assets/orcraft-charts-lab.png)
+
 You and your AI agents write the test logic, in plain Python. The Orcraft framework takes care of the rest: the GUI, the configuration, the machines the tests run on, getting the code to them, the logs, the results and the CI run.
 
 Install with:
